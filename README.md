@@ -4,15 +4,23 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 ## Download
 
-**[⬇ Download FelixRocketSetup.exe (versi 1.8.5)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
+**[⬇ Download FelixRocketSetup.exe (versi 1.8.6)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
 
 - Gratis dicoba **30 hari** dengan semua fitur. Setelah itu masukkan kunci lisensi.
-- Beli lisensi: https://lynk.id/sahabatfelix/m04wnge10151
+- Beli lisensi (QRIS, e-wallet, transfer bank, kartu lewat Midtrans): https://felixrocket.blogspot.com/#pricing
 - Ekstensi Chrome: https://chromewebstore.google.com/detail/felixrocket-connect/jigdjpaedoopncjkiniahnlpajokgfhe
 - Website: https://felixrocket.blogspot.com/
 
 Windows bisa memberi peringatan "penerbit tidak dikenal" karena installer belum ditandatangani.
 Pilih **More info → Run anyway**.
+
+## Perubahan 1.8.6
+
+- Perlindungan lisensi lebih ketat: lisensi bulanan/6 bulan/tahunan dicek online setiap aplikasi dibuka, dan memundurkan jam PC tidak lagi memperpanjang masa aktif.
+- Lisensi yang habis, di-refund, atau dinonaktifkan saat aplikasi terbuka akan meminta kunci baru dalam beberapa menit.
+- Lisensi berbayar yang habis tidak diam-diam kembali ke trial; aplikasi menjelaskan masa lisensi sudah habis.
+
+FelixRocket by Felix Studio · Buleleng, Bali, Indonesia · jokobrig@gmail.com
 
 ## Perubahan 1.8.5
 
