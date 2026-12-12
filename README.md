@@ -25,7 +25,7 @@ Pilih **More info → Run anyway**.
 - Lisensi yang habis, di-refund, atau dinonaktifkan saat aplikasi terbuka akan meminta kunci baru dalam beberapa menit.
 - Lisensi berbayar yang habis tidak diam-diam kembali ke trial; aplikasi menjelaskan masa lisensi sudah habis.
 
-FelixRocket by Felix Studio · Buleleng, Bali, Indonesia · jokobrig@gmail.com
+FelixRocket by Team Felix · Buleleng, Bali, Indonesia · jokobrig@gmail.com
 
 ## Perubahan 1.8.5
 
