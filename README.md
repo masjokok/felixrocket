@@ -4,7 +4,7 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 ## Download
 
-**[⬇ Download FelixRocketSetup.exe (versi 1.8.3)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
+**[⬇ Download FelixRocketSetup.exe (versi 1.8.4)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
 
 - Gratis dicoba **30 hari** dengan semua fitur. Setelah itu masukkan kunci lisensi.
 - Beli lisensi: https://lynk.id/sahabatfelix/m04wnge10151
@@ -13,6 +13,10 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 Windows bisa memberi peringatan "penerbit tidak dikenal" karena installer belum ditandatangani.
 Pilih **More info → Run anyway**.
+
+## Perubahan 1.8.4
+
+- Installer lebih aman: isi installer dikompres biasa (tidak disamarkan) dan semua exe punya info penerbit FelixRocket. Mengurangi peringatan palsu antivirus.
 
 ## Perubahan 1.8.3
 
