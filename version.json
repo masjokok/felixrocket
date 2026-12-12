@@ -1,0 +1,5 @@
+{
+ "version": "1.8.7",
+ "notes": "Downloads captured from Chrome start faster: the link check before a download is accepted now takes at most 7 seconds. Slow sites no longer make Chrome download the same file while FelixRocket also shows the \"Start download\" window. Extension 1.8.4: the YouTube Download button no longer stretches into a long bar, and the download animation plays once instead of twice.",
+ "required": true
+}
