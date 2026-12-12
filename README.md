@@ -1,2 +1,22 @@
-# felixrocket
-FelixRocket Download Manager untuk Windows — pendampng extension FelixRocket Connect.
+# FelixRocket
+
+Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
+
+## Download
+
+**[⬇ Download FelixRocketSetup.exe (versi 1.8.2)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
+
+- Gratis dicoba **30 hari** dengan semua fitur. Setelah itu masukkan kunci lisensi.
+- Beli lisensi: https://lynk.id/sahabatfelix/m04wnge10151
+- Ekstensi Chrome: https://chromewebstore.google.com/detail/felixrocket-connect/jigdjpaedoopncjkiniahnlpajokgfhe
+- Website: https://felixrocket.blogspot.com/
+
+Windows bisa memberi peringatan "penerbit tidak dikenal" karena installer belum ditandatangani.
+Pilih **More info → Run anyway**.
+
+## Perubahan 1.8.2
+
+- Trial 30 hari per PC.
+- Unduhan yang butuh sesi login (kode pemulihan GitHub, form, halaman akun) tidak lagi "Gagal".
+- Unduhan dobel hanya masuk sekali.
+- Ekstensi tersambung otomatis, tanpa pengaturan koneksi.
