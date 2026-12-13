@@ -4,7 +4,7 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 ## Download
 
-**[⬇ Download FelixRocketSetup.exe (versi 1.8.7)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
+**[⬇ Download FelixRocketSetup.exe (versi 1.8.8)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
 
 - Gratis dicoba **30 hari** dengan semua fitur. Setelah itu masukkan kunci lisensi.
 - Beli lisensi (QRIS, e-wallet, transfer bank, kartu lewat Midtrans): https://felixrocket.blogspot.com/#pricing
@@ -14,7 +14,7 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 Windows bisa memberi peringatan "penerbit tidak dikenal" karena installer belum ditandatangani.
 Pilih **More info → Run anyway**.
 
-## Perubahan 1.8.7
+## Perubahan 1.8.8
 
 - Unduhan dari Chrome mulai lebih cepat: pengecekan link maksimal 7 detik, situs lambat tidak lagi membuat Chrome ikut mengunduh saat jendela "Start download" muncul.
 - Ekstensi 1.8.4: tombol Download YouTube tidak lagi memanjang, animasi unduhan cukup sekali.

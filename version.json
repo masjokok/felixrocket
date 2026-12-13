@@ -1,5 +1,5 @@
 {
- "version": "1.8.7",
- "notes": "Downloads captured from Chrome start faster: the link check before a download is accepted now takes at most 7 seconds. Slow sites no longer make Chrome download the same file while FelixRocket also shows the \"Start download\" window. Extension 1.8.4: the YouTube Download button no longer stretches into a long bar, and the download animation plays once instead of twice.",
+ "version": "1.8.8",
+ "notes": "Fixed: Delete Completed > \"Select all completed\" no longer freezes FelixRocket (\"Not Responding\") when the list holds thousands of downloads. All completed rows are selected at once, and moving them to the Trash runs in the background with a busy cursor. Deleted downloads still go to the Trash and can be restored for 30 days. The version number is shown in the window title (FelixRocket Download Manager 1.8.8) and at the bottom left of the Options window.",
  "required": true
 }
