@@ -16,6 +16,13 @@ Pilih **More info → Run anyway**.
 
 ## Perubahan 1.8.8
 
+- Delete Completed → "Select all completed" tidak lagi membuat aplikasi macet (Not Responding) walau ada ribuan unduhan. Yang dihapus tetap masuk Trash 30 hari.
+- Nomor versi tampil di judul jendela dan di jendela Options.
+- Kunci lisensi kini dimasukkan di Options → tab License, lengkap dengan masa berlaku dan link situs.
+- Ekstensi 1.8.5: aplikasi versi lama wajib update; pilihan kualitas video langsung menutup panel tanpa kotak "Added to queue"; halaman setelan ekstensi lebih rapi.
+
+## Perubahan 1.8.7
+
 - Unduhan dari Chrome mulai lebih cepat: pengecekan link maksimal 7 detik, situs lambat tidak lagi membuat Chrome ikut mengunduh saat jendela "Start download" muncul.
 - Ekstensi 1.8.4: tombol Download YouTube tidak lagi memanjang, animasi unduhan cukup sekali.
 
