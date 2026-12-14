@@ -4,7 +4,7 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 ## Download
 
-**[⬇ Download FelixRocketSetup.exe (versi 1.8.8)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
+**[Download FelixRocketSetup.exe (versi 2.0.0)](https://github.com/masjokok/felixrocket/raw/rilis/FelixRocketSetup.exe)**
 
 - Gratis dicoba **30 hari** dengan semua fitur. Setelah itu masukkan kunci lisensi.
 - Beli lisensi (QRIS, e-wallet, transfer bank, kartu lewat Midtrans): https://felixrocket.blogspot.com/#pricing
@@ -13,6 +13,17 @@ Download manager untuk Windows, pendamping ekstensi **FelixRocket Connect**.
 
 Windows bisa memberi peringatan "penerbit tidak dikenal" karena installer belum ditandatangani.
 Pilih **More info → Run anyway**.
+
+## Perubahan 2.0.0
+
+- Edisi baru FelixRocket Premium dalam satu aplikasi dan satu installer. Pengguna biasa dan trial tetap memakai tampilan 1.8; kunci Premium (FRP-...) membuka tampilan gelap Premium dengan sidebar: Downloads, Speed Test, Cleaner, Security, Apps, Media Player, Smart Shutdown dan Settings.
+- Paket Premium 1 Tahun (Rp100.000) dan Premium Lifetime (Rp200.000), satu kunci untuk 2 PC, dicek online setiap aplikasi dibuka. Kunci FR- dan paket lama tidak berubah.
+- Options > License menampilkan nama paket dan jumlah PC yang memakai kunci.
+- Speed Test (speedometer, ping, download, upload, penilaian koneksi; maksimal 10 detik per tes), Cleaner + Duplicate Finder, Security (mesin Microsoft Defender, Force Delete), Apps + Startup Manager, Smart Shutdown, dan Media Player + Converter.
+- Diperbaiki: Microsoft Defender salah mendeteksi FelixRocketSetup.exe dan Uninstall.exe sebagai Trojan:Win32/Ulthar.A!ml. Installer dan uninstaller kini memakai API Windows langsung, tanpa PowerShell, cmd, reg, taskkill atau skrip di folder Temp.
+- Uninstall.exe baru yang kecil (sekitar 3 MB) dan hanya menghapus berkas FelixRocket sendiri. Unduhan dan pengaturan tidak pernah dihapus.
+- Semua exe membawa info versi lengkap; Settings > Apps menampilkan Team Felix sebagai penerbit.
+- Jendela About: "Made by Team Felix", daftar fitur teks biasa tanpa emoji.
 
 ## Perubahan 1.8.8
 

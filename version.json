@@ -1,5 +1,5 @@
 {
- "version": "1.8.8",
- "notes": "Fixed: Delete Completed > \"Select all completed\" no longer freezes FelixRocket (\"Not Responding\") when the list holds thousands of downloads. All completed rows are selected at once, and moving them to the Trash runs in the background with a busy cursor. Deleted downloads still go to the Trash and can be restored for 30 days. The version number is shown in the window title (FelixRocket Download Manager 1.8.8) and at the bottom left of the Options window.",
+ "version": "2.0.0",
+ "notes": "New edition: FelixRocket Premium. One app and one installer for everyone. Regular and trial users keep the familiar 1.8 look. A Premium key (FRP-XXXXX-XXXXX-XXXXX-XXXXX) switches the app to the new dark Premium layout with a sidebar: Downloads, Speed Test, Cleaner, Security, Apps, Media Player, Smart Shutdown and Settings. Premium plans: Premium 1 Year (Rp100.000) and Premium Lifetime (Rp200.000), one key for up to 2 PCs. Premium is checked online every time the app opens; a revoked or refunded key loses Premium. Regular FR- keys and the existing plans are unchanged.",
  "required": true
 }
