@@ -1,5 +1,13 @@
 {
- "version": "2.0.0",
- "notes": "New edition: FelixRocket Premium. One app and one installer for everyone. Regular and trial users keep the familiar 1.8 look. A Premium key (FRP-XXXXX-XXXXX-XXXXX-XXXXX) switches the app to the new dark Premium layout with a sidebar: Downloads, Speed Test, Cleaner, Security, Apps, Media Player, Smart Shutdown and Settings. Premium plans: Premium 1 Year (Rp100.000) and Premium Lifetime (Rp200.000), one key for up to 2 PCs. Premium is checked online every time the app opens; a revoked or refunded key loses Premium. Regular FR- keys and the existing plans are unchanged.",
- "required": true
+ "version": "2.1.1",
+ "notes": "Highlights: automatic updates, built-in Media Player, Photo Viewer and Converter (Premium), Turbo that is never slower than Normal, an Apps cleaner with risk labels and a 30-day Undo Center, on-demand Microsoft Defender scans, and a layout that fits from 960x600. Automatic updates (on by default, can be turned off): signed updates are checked at start and every 6 hours, downloaded slowly in the background (resumable), verified (RSA signature, SHA-256, official location only, no downgrades) and installed when FelixRocket closes, after a PC restart, or with \"Install now\".",
+ "required": false,
+ "setup": {
+  "url": "https://github.com/masjokok/felixrocket/releases/download/v2.1.1/FelixRocketSetup.exe",
+  "size": 105819648,
+  "sha256": "5f7ba4c634bf96f85d4653cede308d3d12808d26b8c01dc6ae26b8eb73e27f93"
+ },
+ "min_ext_version": "1.8.7",
+ "signed": "FRX1-UPDATE",
+ "sig": "Q2IIxP84S8qkg9+n19EBh1wMDLdtM3/3rLRJCrxfYIfKiTwIeWAlffYQR2ybLgUHz9XCxV+N4IdJ480lR6fwNPJ8usYTssMc58R8dqx4SP5InWVGkk9Fc9jwGZ6c+GOceOdgQmTY4WJS8zidwdDI4BQ2xEBJiFf0O2NAcaYA4ibxCYCJutbO+JdV5qzrX2WYOclm8TPC3UrjM06aBLnYsukKKUai8vT7huFCu5FEUZ9ZmZNvQ9v8nMA1ej1D7wYY5C890qIJQEdp+hVzhTvWTdLUw/ocgNVz/vKouRwgm+nJK6tnFDs+P+ufaJUvteS30Vc6Ws0p/S+R6zzlT3CWA6HlA90ftg+nW4474r65gLnEm3rZgYPTfv74JqlaHJLDSBE5kL8nhIeFerHpZhuODFSlM/kl3yr7tiBg8zYENq6RuucCe56jUJR62FCDMFb4ohLqPX+Bhw8tDU9VLrXy0/wAAMtCUqjzrz7ikTdb4Q9FBlX0OvUrcMBI+4hKblEE"
 }
